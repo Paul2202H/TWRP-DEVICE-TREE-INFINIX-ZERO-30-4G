@@ -1,1 +1,1 @@
-## Device config for TWRP Infinix NOTE 40 Pro ( Infinix-X6731B )
+## Device config for TWRP Infinix Zero 30 4G ( Infinix-X6731B)
