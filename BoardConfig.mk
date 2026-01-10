@@ -4,10 +4,7 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-COMMON_PATH := device/infinix/X6731B
-
-TARGET_RECOVERY_DEVICE_DIRS := \
-    $(DEVICE_PATH)
+DEVICE_PATH := device/infinix/X6731B
 
 # Architecture
 TARGET_ARCH := arm64
@@ -109,7 +106,7 @@ TARGET_BOARD_PLATFORM := mt6789
 BOARD_VNDK_VERSION := current
 
 # Properties
-TARGET_SYSTEM_PROP += $(DEVICE_PATH)/system.prop
+TARGET_SYSTEM_PROP := $(DEVICE_PATH)/system.prop
 
 # Recovery
 BOARD_HAS_LARGE_FILESYSTEM := true
